@@ -1,0 +1,7 @@
+# O robô (robo_pedidos.py) só usa biblioteca padrão — nada a instalar.
+# A API (api.py) precisa de FastAPI + Uvicorn:
+fastapi
+uvicorn
+# O scraper (scraper_produtos.py) precisa de Requests + BeautifulSoup:
+requests
+beautifulsoup4

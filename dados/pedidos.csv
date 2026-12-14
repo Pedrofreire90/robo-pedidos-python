@@ -1,0 +1,13 @@
+id,cliente,email,produto,quantidade,preco_unitario,data
+1,Ana Souza,ana.souza@email.com,Mouse sem fio,2,89.90,2026-12-01
+2,Bruno Lima,bruno.lima@email.com,Teclado mecânico,1,249.00,2026-12-01
+3,Carla Mendes,carla.mendes@email.com,Mouse sem fio,3,89.90,2026-12-02
+4,Diego Rocha,diego.rocha@email,Monitor 24 polegadas,1,899.00,2026-12-02
+5,Elaine Prado,elaine.prado@email.com,Teclado mecânico,0,249.00,2026-12-03
+6,Felipe Torres,felipe.torres@email.com,Monitor 24 polegadas,2,899.00,2026-12-03
+7,Gabriela Nunes,gabriela.nunes@email.com,Webcam HD,1,-129.90,2026-12-04
+8,Henrique Alves,henrique.alves@email.com,Webcam HD,4,129.90,2026-12-04
+9,Isabela Costa,isabela.costa@email.com,Mouse sem fio,1,89.90,2026-12-05
+10,João Pereira,joao.pereira@email.com,Teclado mecânico,2,249.00,2026-12-05
+11,Larissa Dias,larissa.dias@email.com,Monitor 24 polegadas,1,899.00,2026-12-06
+12,Marcos Vieira,marcos.vieira@email.com,Webcam HD,2,129.90,2026-12-06

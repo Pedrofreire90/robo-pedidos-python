@@ -1,0 +1,17 @@
+[12:28:35] 🤖 Robô iniciado — processamento de pedidos
+[12:28:35] Abrindo a planilha: pedidos.csv
+[12:28:35]   Pedido 1: OK — Ana Souza, total R$ 179.80
+[12:28:35]   Pedido 2: OK — Bruno Lima, total R$ 249.00
+[12:28:35]   Pedido 3: OK — Carla Mendes, total R$ 269.70
+[12:28:35]   Pedido 4: rejeitado — e-mail inválido
+[12:28:35]   Pedido 5: rejeitado — quantidade deve ser maior que zero
+[12:28:35]   Pedido 6: OK — Felipe Torres, total R$ 1798.00
+[12:28:35]   Pedido 7: rejeitado — preço deve ser maior que zero
+[12:28:35]   Pedido 8: OK — Henrique Alves, total R$ 519.60
+[12:28:35]   Pedido 9: OK — Isabela Costa, total R$ 89.90
+[12:28:35]   Pedido 10: OK — João Pereira, total R$ 498.00
+[12:28:35]   Pedido 11: OK — Larissa Dias, total R$ 899.00
+[12:28:35]   Pedido 12: OK — Marcos Vieira, total R$ 259.80
+[12:28:35] Leitura concluída: 9 válidos, 3 com erro
+[12:28:35] Gravando pedidos válidos no banco SQLite (pedidos.db)...
+[12:28:35] Banco atualizado e resumo por produto calculado com SQL.

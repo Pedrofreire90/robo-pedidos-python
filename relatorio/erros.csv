@@ -1,0 +1,4 @@
+id,cliente,email,produto,motivo
+4,Diego Rocha,diego.rocha@email,Monitor 24 polegadas,e-mail inválido
+5,Elaine Prado,elaine.prado@email.com,Teclado mecânico,quantidade deve ser maior que zero
+7,Gabriela Nunes,gabriela.nunes@email.com,Webcam HD,preço deve ser maior que zero
